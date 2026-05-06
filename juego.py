@@ -1,4 +1,8 @@
+# Juego creado por Fransheska- Repaso de Git
+
 import random
+
+# ... resto del código ...
 
 def jugar():
  print(" --- ¡Adivina el Número! --- ")
